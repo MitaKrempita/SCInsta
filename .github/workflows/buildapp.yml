@@ -91,7 +91,7 @@ jobs:
           cd main
           mkdir -p packages
           pip install -q gdown
-          gdown --id "1kcQaGM0o4lQcDiyILtk5m24AjPLLMyWD" -O packages/com.burbn.instagram.ipa
+          gdown "1kcQaGM0o4lQcDiyILtk5m24AjPLLMyWD" -O packages/com.burbn.instagram.ipa
           file packages/com.burbn.instagram.ipa
           ls -la packages
         env:
